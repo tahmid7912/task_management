@@ -1,0 +1,137 @@
+[
+  {
+    "id": "TCK-001",
+    "title": "Login page error",
+    "description": "User unable to log in using valid credentials. Error 500 displayed.",
+    "customer": "Acme Corp",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2026-03-01T09:15:00Z"
+  },
+  {
+    "id": "TCK-002",
+    "title": "Password reset not working",
+    "description": "Password reset link expires immediately after clicking.",
+    "customer": "Beta Industries",
+    "priority": "Medium",
+    "status": "In Progress",
+    "createdAt": "2026-03-01T10:22:00Z"
+  },
+  {
+    "id": "TCK-003",
+    "title": "Billing discrepancy",
+    "description": "Invoice shows incorrect subscription amount for February.",
+    "customer": "Gamma LLC",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2026-03-01T11:05:00Z"
+  },
+  {
+    "id": "TCK-004",
+    "title": "Feature request: Dark mode",
+    "description": "Customer requested dark mode for dashboard interface.",
+    "customer": "Delta Co",
+    "priority": "Low",
+    "status": "Closed",
+    "createdAt": "2026-02-28T14:40:00Z"
+  },
+  {
+    "id": "TCK-005",
+    "title": "Mobile app crash",
+    "description": "App crashes when uploading profile picture on iOS.",
+    "customer": "Epsilon Ltd",
+    "priority": "Critical",
+    "status": "In Progress",
+    "createdAt": "2026-03-02T08:30:00Z"
+  },
+  {
+    "id": "TCK-006",
+    "title": "Slow dashboard loading",
+    "description": "Dashboard takes more than 15 seconds to load reports.",
+    "customer": "Zeta Solutions",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2026-03-02T09:45:00Z"
+  },
+  {
+    "id": "TCK-007",
+    "title": "API integration issue",
+    "description": "Third-party API returns unauthorized error despite valid API key.",
+    "customer": "Eta Enterprises",
+    "priority": "High",
+    "status": "In Progress",
+    "createdAt": "2026-03-02T11:10:00Z"
+  },
+  {
+    "id": "TCK-008",
+    "title": "Data export malfunction",
+    "description": "CSV export generates empty file for large datasets.",
+    "customer": "Theta Corp",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2026-03-02T13:55:00Z"
+  },
+  {
+    "id": "TCK-009",
+    "title": "Notification emails delayed",
+    "description": "System notification emails are delayed by several hours.",
+    "customer": "Iota Systems",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2026-03-03T07:20:00Z"
+  },
+  {
+    "id": "TCK-010",
+    "title": "User role permissions incorrect",
+    "description": "Standard users can access admin-only settings page.",
+    "customer": "Kappa Group",
+    "priority": "Critical",
+    "status": "In Progress",
+    "createdAt": "2026-03-03T08:45:00Z"
+  },
+  {
+    "id": "TCK-011",
+    "title": "Search functionality broken",
+    "description": "Search returns no results even for existing records.",
+    "customer": "Lambda Inc",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2026-03-03T09:30:00Z"
+  },
+  {
+    "id": "TCK-012",
+    "title": "Two-factor authentication issue",
+    "description": "Users not receiving SMS verification codes.",
+    "customer": "Mu Technologies",
+    "priority": "Critical",
+    "status": "Open",
+    "createdAt": "2026-03-03T10:10:00Z"
+  },
+  {
+    "id": "TCK-013",
+    "title": "UI alignment issue on Safari",
+    "description": "Buttons overlap text fields on Safari browser.",
+    "customer": "Nu Digital",
+    "priority": "Low",
+    "status": "Closed",
+    "createdAt": "2026-03-03T11:25:00Z"
+  },
+  {
+    "id": "TCK-014",
+    "title": "Subscription cancellation failure",
+    "description": "Users unable to cancel subscription from account settings.",
+    "customer": "Xi Services",
+    "priority": "High",
+    "status": "In Progress",
+    "createdAt": "2026-03-03T12:40:00Z"
+  },
+  {
+    "id": "TCK-015",
+    "title": "Performance degradation after update",
+    "description": "System performance slowed significantly after latest release.",
+    "customer": "Omicron Labs",
+    "priority": "Critical",
+    "status": "Open",
+    "createdAt": "2026-03-03T14:05:00Z"
+  }
+]

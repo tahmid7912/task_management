@@ -1,0 +1,10 @@
+.Cards{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+
+    max-width: 1400px;
+    padding: 20px;
+    margin: 8px;
+    
+
+}
